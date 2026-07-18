@@ -20,7 +20,7 @@ A web-based password generator that creates secure, customizable passwords with 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Sahirali7/password-generator.git
+   git clone https://github.com/SahirAli7/password-generator.git
    ```
 2. Navigate to the project folder:
    ```bash
@@ -28,4 +28,4 @@ A web-based password generator that creates secure, customizable passwords with 
    ```
 3. Open `index.html` in your browser.
 
-Or visit the live hosted version at: [Live URL](https://Sahirali7.github.io/password-generator/)
+Or visit the live hosted version at: [Live URL](https://SahirAli7.github.io/password-generator/)
