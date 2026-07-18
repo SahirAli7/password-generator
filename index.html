@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <svg class="lock-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+      </svg>
+      <h1>Password Generator</h1>
+      <p class="subtitle">Generate secure passwords instantly.</p>
+    </div>
+
+    <div class="password-box">
+      <input type="text" id="passwordOutput" readonly placeholder="Click Generate" />
+      <button type="button" id="copyBtn" disabled>Copy</button>
+    </div>
+
+    <p id="message"></p>
+
+    <div class="option">
+      <div class="option-row">
+        <label for="lengthInput">Password Length</label>
+        <span id="lengthLabel">12</span>
+      </div>
+      <input type="range" id="lengthInput" min="4" max="24" value="12" />
+    </div>
+
+    <div class="option">
+      <label><input type="checkbox" id="uppercase" checked /> Include Uppercase (A-Z)</label>
+    </div>
+    <div class="option">
+      <label><input type="checkbox" id="lowercase" checked /> Include Lowercase (a-z)</label>
+    </div>
+    <div class="option">
+      <label><input type="checkbox" id="numbers" checked /> Include Numbers (0-9)</label>
+    </div>
+    <div class="option">
+      <label><input type="checkbox" id="symbols" /> Include Symbols (!@#$%)</label>
+    </div>
+
+    <button type="button" id="generateBtn">Generate Password</button>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
